@@ -250,6 +250,14 @@ advance:
 	
 	mov dl, -1
 	; calculate new state for cell
+	; From Wikipedia, the free encyclopedia:
+	;     To avoid decisions and branches in the counting loop, the rules can be
+	;     rearranged  from an egocentric approach of the inner field regarding
+	;     its neighbours to a scientific observer's viewpoint: if the sum of all
+	;     nine fields in a given neighbourhood is three, the inner field state
+	;     for the next generation will be life; if the all-field sum is four,
+	;     the inner field retains its current state; and every other sum sets
+	;     the inner field to death.
 	pop ax ; get neighbor count
 	cmp ax, 4 ; cell will remain the same
 	je .endcalculation
