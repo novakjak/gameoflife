@@ -1,10 +1,5 @@
 bits 16
 org 0x7c00
-; 	jmp start
-
-; times 0x3e -( $ - $$ ) db 0 ; skip over bios parameter block (FAT headers)
-
-; start:
 	; set video mode and clear screen
 	mov ah, 0   ; set the video mode
 	mov al, 3
