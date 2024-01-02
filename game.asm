@@ -126,7 +126,7 @@ handlekeyboard:
 	jne .ret
 	xor ax, ax
 	mov cx, 8000
-	mov si, memory
+	mov di, memory
 	rep stosb
 .ret:
 	ret
